@@ -1,0 +1,1371 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FlexTier Advertising | Brand &bull; Creative &bull; Performance</title>
+  <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              red: '#D32F2F',
+              crimson: '#B71C1C',
+              glow: '#EF4444',
+              obsidian: '#0B0E14',
+              midnight: '#11161F',
+              slate: '#141A24',
+              elevated: '#19212E',
+              border: '#232D3D',
+            }
+          },
+          boxShadow: {
+            'dark-card': '0 16px 40px -12px rgba(0, 0, 0, 0.55)',
+            'crimson-glow': '0 18px 42px -12px rgba(211, 47, 47, 0.35)',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    :root {
+      --bg-obsidian: #0B0E14;
+      --bg-midnight: #11161F;
+      --bg-slate: #141A24;
+      --accent-crimson: #D32F2F;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: var(--bg-midnight);
+      color: #F8FAFC;
+      overflow-x: hidden;
+    }
+
+    h1, h2, h3, h4, .font-display {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0B0E14;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #232D3D;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #D32F2F;
+    }
+
+    /* Subtle Architectural Grid Background */
+    .bg-arch-grid {
+      background-size: 44px 44px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    }
+
+    /* Glassmorphic Dark Panel */
+    .glass-dark {
+      background: linear-gradient(145deg, rgba(20, 26, 36, 0.88), rgba(11, 14, 20, 0.92));
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    /* Pillar Index Row Hover */
+    .pillar-index-card {
+      transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .pillar-index-card:hover {
+      background-color: #19212E;
+      border-color: rgba(211, 47, 47, 0.65);
+      transform: translateY(-2px);
+      box-shadow: 0 14px 30px -10px rgba(211, 47, 47, 0.25);
+    }
+
+    /* What We Do Matrix Cell */
+    .what-we-do-cell {
+      transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+    .what-we-do-cell:hover {
+      background-color: #19212E;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 28px -10px rgba(211, 47, 47, 0.28);
+      z-index: 10;
+    }
+    .what-we-do-cell:hover svg {
+      stroke: #EF4444;
+      transform: scale(1.08);
+    }
+    .what-we-do-cell svg {
+      transition: transform 0.25s ease, stroke 0.25s ease;
+    }
+
+    /* Range Slider Styling */
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      background: #232D3D;
+      height: 6px;
+      border-radius: 999px;
+    }
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: #D32F2F;
+      cursor: pointer;
+      border: 2px solid #FFFFFF;
+      box-shadow: 0 0 12px rgba(211, 47, 47, 0.7);
+    }
+
+    /* Tab Transition */
+    .tab-panel {
+      animation: fadeSlideUp 0.32s ease forwards;
+    }
+    @keyframes fadeSlideUp {
+      from {
+        opacity: 0;
+        transform: translateY(8px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-brand-red selection:text-white bg-brand-midnight text-slate-100">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY DARK NAVIGATION BAR WITH EXACT FT LOGO (image_379875.png)   -->
+  <!-- ===================================================================== -->
+  <header class="sticky top-0 z-50 border-b border-white/[0.07] bg-brand-obsidian/90 backdrop-blur-xl">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        <!-- Exact Custom FlexTier Advertising Brand Mark -->
+        <a href="#top" class="flex items-center gap-3.5 group focus:outline-none">
+          <div class="w-11 h-11 sm:w-12 sm:h-12 rounded-xl overflow-hidden bg-brand-obsidian border border-white/15 group-hover:scale-105 transition-transform shrink-0"><img src="https://i.pinimg.com/736x/51/63/07/516307413c361aa1ee4a1b748ed4a8b6.jpg" alt="FlexTier Advertising Logo" class="w-full h-full object-cover" /></div>
+          <div class="flex flex-col">
+            <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight text-white leading-none">
+              FlexTier <span class="text-brand-red">Advertising</span>
+            </span>
+            <span class="text-[10px] sm:text-[11px] font-semibold uppercase tracking-[0.2em] text-slate-400 mt-1.5">
+              BRAND &bull; CREATIVE &bull; PERFORMANCE
+            </span>
+          </div>
+        </a>
+
+        <!-- Desktop Navigation Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-slate-300">
+          <a href="#core-pillars" class="hover:text-white transition-colors">10 Pillars</a>
+          <a href="#growth-engines" class="hover:text-white transition-colors">Growth Engines</a>
+          <a href="#what-we-do" class="hover:text-white transition-colors">What We Do</a>
+          <a href="#why-flextier" class="hover:text-white transition-colors">Why FlexTier</a>
+          <a href="#credentials" class="hover:text-white transition-colors">Track Record</a>
+        </nav>
+
+        <!-- Action CTA & Mobile Toggle -->
+        <div class="flex items-center gap-3">
+          <a href="contact.html" class="inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-brand-slate hover:bg-brand-elevated text-white border border-white/15 font-display font-bold text-sm transition-all">Contact us</a>
+          <a href="#campaign-planner" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-brand-red hover:bg-brand-crimson text-white font-display font-bold text-sm shadow-crimson-glow transition-all">
+            <span>Start a Campaign</span>
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" />
+            </svg>
+          </a>
+          <button id="mobile-menu-btn" aria-label="Toggle Menu" class="lg:hidden p-2.5 rounded-xl border border-white/10 bg-brand-slate text-slate-200 hover:bg-brand-elevated transition-colors">
+            <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Navigation -->
+    <div id="mobile-menu" class="hidden lg:hidden border-t border-white/10 bg-brand-obsidian px-4 pt-3 pb-6 space-y-1.5 shadow-2xl">
+      <a href="#core-pillars" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-brand-slate hover:text-brand-red">10 Specialized Pillars</a>
+      <a href="#growth-engines" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-brand-slate hover:text-brand-red">Creative, Social, Influencer &amp; Paid Ads</a>
+      <a href="#what-we-do" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-brand-slate hover:text-brand-red">What We Do (24 Capabilities)</a>
+      <a href="#why-flextier" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-brand-slate hover:text-brand-red">Why Brands Choose FlexTier</a>
+      <a href="#credentials" class="mobile-nav-link block px-3.5 py-2.5 rounded-xl text-sm font-semibold text-slate-200 hover:bg-brand-slate hover:text-brand-red">Certified Excellence &amp; Wins</a>
+      <div class="pt-3 space-y-2">
+        <a href="contact.html" class="mobile-nav-link block w-full text-center px-4 py-3 rounded-xl border border-white/15 bg-brand-slate text-white font-display font-bold text-sm">Contact us</a>
+        <a href="#campaign-planner" class="mobile-nav-link block w-full text-center px-4 py-3 rounded-xl bg-brand-red text-white font-display font-bold text-sm">
+          Start Your Brand Campaign
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. ULTRA-MODERN DARK HERO + INTERACTIVE CHANNEL & ROAS SIMULATOR      -->
+  <!-- ===================================================================== -->
+  <section id="top" class="relative overflow-hidden bg-brand-obsidian bg-arch-grid pt-14 pb-20 sm:pt-20 sm:pb-28 border-b border-white/[0.07]">
+    <!-- Ambient Crimson Glow Orbs -->
+    <div class="pointer-events-none absolute -top-32 -left-32 w-[460px] h-[460px] rounded-full bg-brand-red/15 blur-[130px]"></div>
+    <div class="pointer-events-none absolute bottom-0 right-0 w-[420px] h-[420px] rounded-full bg-brand-red/10 blur-[140px]"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+        <!-- Left Headline & Value Proposition -->
+        <div class="lg:col-span-12 space-y-7">
+          <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-brand-slate border border-white/10">
+            <span class="w-2 h-2 rounded-full bg-brand-red animate-pulse"></span>
+            <span class="text-xs font-bold uppercase tracking-[0.18em] text-slate-300">Full-Spectrum Brand &amp; Performance Agency</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[3.75rem] text-white tracking-tight leading-[1.06]">
+            We Architect <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-red via-red-400 to-white">Unignorable</span> Brands.
+          </h1>
+
+          <p class="text-base sm:text-lg text-slate-300/90 max-w-2xl leading-relaxed font-normal">
+            From high-reach ATL broadcasts and retail BTL activations to scroll-stopping creative design, creator partnerships, and precision paid media—<strong class="text-white font-semibold">FlexTier Advertising</strong> engineers cultural authority and measurable revenue growth.
+          </p>
+
+          <!-- Primary & Secondary CTAs -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4 pt-1">
+            <a href="#campaign-planner" class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-xl bg-brand-red hover:bg-brand-crimson text-white font-display font-bold text-base shadow-crimson-glow transition-all">
+              <span>Launch Your Campaign</span>
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M13 7l5 5m0 0l-5 5m5-5H6" />
+              </svg>
+            </a>
+            <a href="#core-pillars" class="inline-flex items-center justify-center gap-2 px-6 py-4 rounded-xl bg-brand-slate hover:bg-brand-elevated text-white border border-white/10 font-display font-bold text-base transition-all">
+              <span>Explore 10 Pillars</span>
+            </a>
+          </div>
+
+          <!-- Clean Live Metrics Strip -->
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-5 pt-7 border-t border-white/10">
+            <div>
+              <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">4.8<span class="text-brand-red">x</span></div>
+              <div class="text-xs font-medium text-slate-400 mt-1">Average Paid ROAS</div>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">2.4B<span class="text-brand-red">+</span></div>
+              <div class="text-xs font-medium text-slate-400 mt-1">Omnichannel Reach</div>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">+64<span class="text-brand-red">%</span></div>
+              <div class="text-xs font-medium text-slate-400 mt-1">Avg. Conversion Lift</div>
+            </div>
+            <div>
+              <div class="font-display font-extrabold text-2xl sm:text-3xl text-white">14<span class="text-brand-red">+</span></div>
+              <div class="text-xs font-medium text-slate-400 mt-1">Active Global Markets</div>
+            </div>
+          </div>
+        </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. 10 SPECIALIZED PILLARS TO SCALE (CLEAN NAMES-ONLY ARCHITECTURAL GRID) -->
+  <!-- ===================================================================== -->
+  <section id="core-pillars" class="py-20 sm:py-24 bg-brand-midnight border-b border-white/[0.07]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-8 h-[2px] bg-brand-red"></span>
+            <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-brand-red">Core Disciplines</span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[2.6rem] text-white tracking-tight">
+            10 Specialized Pillars to Scale
+          </h2>
+        </div>
+        <p class="text-sm text-slate-400 max-w-sm">
+          Click any pillar below to inspect its scope or add it directly to your custom campaign brief.
+        </p>
+      </div>
+
+      <!-- Clean 10-Pillar Names-Only Architectural Index Grid -->
+      <div id="pillars-names-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-4">
+        <!-- Rendered cleanly by JavaScript with ONLY numbers and pillar names -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. FLAGSHIP GROWTH ENGINES: CREATIVE, SOCIAL, INFLUENCER & PAID ADS   -->
+  <!-- ===================================================================== -->
+  <section id="growth-engines" class="py-20 sm:py-24 bg-brand-obsidian border-b border-white/[0.07]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-12">
+        <div class="max-w-2xl">
+          <div class="flex items-center gap-3 mb-3">
+            <span class="w-8 h-[2px] bg-brand-red"></span>
+            <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-brand-red">Digital &amp; Creative Mastery</span>
+          </div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
+            Creative Design, Social, Influencer &amp; Paid Marketing
+          </h2>
+        </div>
+        <p class="text-sm sm:text-base text-slate-400 max-w-md">
+          Switch between our four flagship digital growth engines to explore deliverables and verified performance benchmarks.
+        </p>
+      </div>
+
+      <!-- Interactive Tabs Navigation -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-3 mb-8" role="tablist">
+        <button onclick="switchPillarTab('creative')" id="tab-btn-creative" class="pillar-tab-btn text-left p-4 sm:p-5 rounded-2xl border border-brand-red bg-brand-slate shadow-crimson-glow transition-all cursor-pointer">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-brand-red block">Engine 01</span>
+          <span class="font-display font-extrabold text-base sm:text-lg text-white mt-1 block">Creative Designing</span>
+        </button>
+
+        <button onclick="switchPillarTab('social')" id="tab-btn-social" class="pillar-tab-btn text-left p-4 sm:p-5 rounded-2xl border border-white/10 bg-brand-slate/60 hover:bg-brand-slate transition-all cursor-pointer">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block">Engine 02</span>
+          <span class="font-display font-extrabold text-base sm:text-lg text-white mt-1 block">Social Media Marketing</span>
+        </button>
+
+        <button onclick="switchPillarTab('influencer')" id="tab-btn-influencer" class="pillar-tab-btn text-left p-4 sm:p-5 rounded-2xl border border-white/10 bg-brand-slate/60 hover:bg-brand-slate transition-all cursor-pointer">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block">Engine 03</span>
+          <span class="font-display font-extrabold text-base sm:text-lg text-white mt-1 block">Influencer Marketing</span>
+        </button>
+
+        <button onclick="switchPillarTab('paid')" id="tab-btn-paid" class="pillar-tab-btn text-left p-4 sm:p-5 rounded-2xl border border-white/10 bg-brand-slate/60 hover:bg-brand-slate transition-all cursor-pointer">
+          <span class="text-[11px] font-bold uppercase tracking-widest text-slate-400 block">Engine 04</span>
+          <span class="font-display font-extrabold text-base sm:text-lg text-white mt-1 block">Paid Marketing</span>
+        </button>
+      </div>
+
+      <!-- Dynamic Tab Content Panel -->
+      <div id="pillar-tab-content" class="rounded-3xl bg-brand-slate border border-white/10 p-6 sm:p-10 shadow-dark-card">
+        <!-- Populated via JavaScript -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. "WHAT WE DO" 24-CAPABILITY MATRIX (Dark Midnight Slate Edition)    -->
+  <!-- ===================================================================== -->
+  <section id="what-we-do" class="py-20 sm:py-24 bg-brand-midnight border-b border-white/[0.07]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <div class="flex items-center gap-3 mb-4">
+          <span class="w-8 h-[2px] bg-brand-red"></span>
+          <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-brand-red">WHAT WE DO</span>
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-5xl text-white tracking-tight leading-[1.12]">
+          Right here, we turn expectations to reality
+        </h2>
+        <p class="text-lg sm:text-xl text-slate-400 mt-4 font-normal">
+          What aspirations are you nurturing for today?
+        </p>
+      </div>
+
+      <!-- 4x6 Grid of 24 Capabilities on Dark Slate -->
+      <div id="what-we-do-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 border-t border-l border-white/10 bg-brand-slate/80 rounded-2xl overflow-hidden shadow-dark-card">
+        <!-- Rendered dynamically via JS -->
+      </div>
+
+      <div class="mt-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-400">
+        <span>Click any capability tile above to add it directly to your custom campaign brief.</span>
+        <a href="#campaign-planner" class="font-display font-bold text-brand-glow hover:underline">Build a Multi-Service Package &rarr;</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. UPGRADED "WHY BRANDS CHOOSE FLEXTIER" EXECUTIVE BENTO GRID         -->
+  <!-- ===================================================================== -->
+  <section id="why-flextier" class="py-20 sm:py-24 bg-brand-obsidian border-b border-white/[0.07]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-14">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-[2px] bg-brand-red"></span>
+          <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-brand-red">The FlexTier Advantage</span>
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[2.6rem] text-white tracking-tight">
+          Why Ambitious Brands Choose FlexTier Over Conventional Agencies
+        </h2>
+        <p class="text-slate-400 text-base sm:text-lg mt-3 leading-relaxed">
+          Legacy agencies separate brand storytelling from revenue accountability. FlexTier operates as an integrated growth partner built for speed, creative distinction, and measurable ROI.
+        </p>
+      </div>
+
+      <!-- Executive 4-Card Bento Advantage Grid -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+        <!-- Bento Card 1 (Wide 7 cols) -->
+        <div class="lg:col-span-7 glass-dark rounded-3xl p-7 sm:p-9 flex flex-col justify-between group hover:border-brand-red/40 transition-all">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded-lg bg-brand-red/15 border border-brand-red/30 text-brand-glow font-display font-bold text-xs uppercase tracking-wider">
+                01 &bull; Unified Attribution
+              </span>
+              <span class="text-xs font-semibold text-slate-400">ATL + BTL + Digital</span>
+            </div>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-3">
+              Full-Stack ATL + Digital Attribution Under One Roof
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Your outdoor billboards, retail POS displays, influencer content, and Meta/Google ad funnels are engineered by one unified strategy pod. Every offline and online touchpoint reinforces the same conversion journey.
+            </p>
+          </div>
+          <div class="mt-8 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-2 text-xs font-semibold text-emerald-400">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>Zero siloed handoffs between creative &amp; media teams</span>
+            </div>
+            <span class="font-display font-extrabold text-sm text-white">+41% Cross-Channel Lift</span>
+          </div>
+        </div>
+
+        <!-- Bento Card 2 (5 cols) -->
+        <div class="lg:col-span-5 glass-dark rounded-3xl p-7 sm:p-9 flex flex-col justify-between group hover:border-brand-red/40 transition-all">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-200 font-display font-bold text-xs uppercase tracking-wider">
+                02 &bull; Senior Pods
+              </span>
+              <span class="text-xs font-semibold text-brand-red">10+ Yrs Avg. Experience</span>
+            </div>
+            <h3 class="font-display font-extrabold text-2xl text-white mb-3">
+              Senior-Only Creative &amp; Media Leadership
+            </h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              We never bait-and-switch with senior directors in the pitch and juniors on your account. Executive creative directors and senior media buyers actively run your brand every week.
+            </p>
+          </div>
+          <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+            <span>Direct Slack &amp; Weekly Strategy War-Rooms</span>
+            <span class="text-white font-bold">100% Senior Led</span>
+          </div>
+        </div>
+
+        <!-- Bento Card 3 (5 cols) -->
+        <div class="lg:col-span-5 glass-dark rounded-3xl p-7 sm:p-9 flex flex-col justify-between group hover:border-brand-red/40 transition-all">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded-lg bg-white/5 border border-white/10 text-slate-200 font-display font-bold text-xs uppercase tracking-wider">
+                03 &bull; Agile Velocity
+              </span>
+              <span class="text-xs font-semibold text-brand-red">48-Hour Turnaround</span>
+            </div>
+            <h3 class="font-display font-extrabold text-2xl text-white mb-3">
+              48-Hour Rapid Creative &amp; Ad Testing Sprints
+            </h3>
+            <p class="text-slate-300 text-sm leading-relaxed">
+              Modern attention spans decay fast. Our modular production studio ships high-converting ad variations, bilingual copy, and landing page tests in 48 hours—not 6 weeks.
+            </p>
+          </div>
+          <div class="mt-8 pt-5 border-t border-white/10 flex items-center justify-between text-xs text-slate-400">
+            <span>Weekly Hook &amp; Visual Refresh Cycles</span>
+            <span class="text-white font-bold">3.2x Faster Launch</span>
+          </div>
+        </div>
+
+        <!-- Bento Card 4 (Wide 7 cols) -->
+        <div class="lg:col-span-7 glass-dark rounded-3xl p-7 sm:p-9 flex flex-col justify-between group hover:border-brand-red/40 transition-all">
+          <div>
+            <div class="flex items-center justify-between mb-6">
+              <span class="px-3 py-1 rounded-lg bg-brand-red/15 border border-brand-red/30 text-brand-glow font-display font-bold text-xs uppercase tracking-wider">
+                04 &bull; Radical Transparency
+              </span>
+              <span class="text-xs font-semibold text-slate-400">Real-Time Telemetry</span>
+            </div>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-3">
+              Live 24/7 Revenue, CAC &amp; ROAS Attribution Dashboards
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              Forget padded monthly PDFs full of vanity impressions. Monitor live ad spend, qualified lead pipeline, creator promo-code sales, and net contribution margin from a single executive portal.
+            </p>
+          </div>
+          <div class="mt-8 pt-5 border-t border-white/10 flex flex-wrap items-center justify-between gap-4">
+            <div class="flex items-center gap-2 text-xs font-semibold text-emerald-400">
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+              <span>Server-side CAPI, CRM &amp; e-commerce revenue sync</span>
+            </div>
+            <span class="font-display font-extrabold text-sm text-white">100% Spend Visibility</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. UPGRADED "CERTIFIED EXCELLENCE BACKED BY OVER A DECADE OF MARKET WINS" -->
+  <!-- ===================================================================== -->
+  <section id="credentials" class="py-20 sm:py-24 bg-brand-midnight border-b border-white/[0.07]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Header -->
+      <div class="max-w-3xl mb-12">
+        <div class="flex items-center gap-3 mb-3">
+          <span class="w-8 h-[2px] bg-brand-red"></span>
+          <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-brand-red">Credentials &amp; Track Record</span>
+        </div>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[2.6rem] text-white tracking-tight leading-tight">
+          Certified Excellence Backed by Over a Decade of Market Wins
+        </h2>
+        <p class="text-slate-400 text-base sm:text-lg mt-3 leading-relaxed">
+          Accredited by the world’s leading ad platforms and trusted by category leaders across FMCG, retail, real estate, hospitality, and high-growth tech.
+        </p>
+      </div>
+
+      <!-- High-Contrast Executive Milestone Bar -->
+      <div class="grid grid-cols-2 lg:grid-cols-4 gap-4 mb-10">
+        <div class="p-6 rounded-2xl bg-brand-slate border border-white/10">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Track Record</span>
+          <div class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">12<span class="text-brand-red">+</span> Years</div>
+          <p class="text-xs text-slate-400 mt-1">Regional &amp; Global Brand Scaling</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-brand-slate border border-white/10">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Client Portfolio</span>
+          <div class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">340<span class="text-brand-red">+</span></div>
+          <p class="text-xs text-slate-400 mt-1">Enterprise &amp; Challenger Brands</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-brand-slate border border-white/10">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Media Efficiency</span>
+          <div class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">4.8<span class="text-brand-red">x</span></div>
+          <p class="text-xs text-slate-400 mt-1">Verified Blended Paid ROAS</p>
+        </div>
+        <div class="p-6 rounded-2xl bg-brand-slate border border-white/10">
+          <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Campaign Scale</span>
+          <div class="font-display font-extrabold text-3xl sm:text-4xl text-white mt-2">2.4B<span class="text-brand-red">+</span></div>
+          <p class="text-xs text-slate-400 mt-1">Delivered Brand Impressions</p>
+        </div>
+      </div>
+
+      <!-- Partner Accreditation Badges Strip -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 mb-12">
+        <div class="p-5 rounded-2xl bg-brand-obsidian border border-white/10 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-red/15 border border-brand-red/30 flex items-center justify-center font-display font-extrabold text-brand-glow text-lg shrink-0">
+            G
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-sm text-white">Google Premier Partner</h3>
+            <p class="text-xs text-slate-400 mt-0.5">Top 3% Search, YouTube &amp; PMax Tier</p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-brand-obsidian border border-white/10 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-red/15 border border-brand-red/30 flex items-center justify-center font-display font-extrabold text-brand-glow text-lg shrink-0">
+            M
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-sm text-white">Meta Business Partner</h3>
+            <p class="text-xs text-slate-400 mt-0.5">Certified Creative &amp; Media Buying</p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-brand-obsidian border border-white/10 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-red/15 border border-brand-red/30 flex items-center justify-center font-display font-extrabold text-brand-glow text-lg shrink-0">
+            T
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-sm text-white">TikTok &amp; Snap Partner</h3>
+            <p class="text-xs text-slate-400 mt-0.5">Spark Ads &amp; Creator Commerce Certified</p>
+          </div>
+        </div>
+
+        <div class="p-5 rounded-2xl bg-brand-obsidian border border-white/10 flex items-center gap-4">
+          <div class="w-12 h-12 rounded-xl bg-brand-red/15 border border-brand-red/30 flex items-center justify-center font-display font-extrabold text-brand-glow text-sm shrink-0">
+            ISO
+          </div>
+          <div>
+            <h3 class="font-display font-bold text-sm text-white">ISO 9001 Quality Certified</h3>
+            <p class="text-xs text-slate-400 mt-0.5">Audited ATL, BTL &amp; Exhibition QA</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Verified Case Study Proof Cards -->
+      <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+        <div class="p-7 rounded-3xl bg-brand-slate border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs mb-4">
+              <span class="font-bold uppercase tracking-wider text-brand-red">FMCG &amp; Modern Trade</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-400 font-bold">+310% Sell-Through</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2">
+              National Product Rollout Across 180+ Supermarkets
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+              Unified packaging redesign, BTL in-store POS displays, 45 vetted lifestyle creators, and geo-fenced paid social to sell out initial inventory in 6 weeks.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+            <span>Scope: Branding + BTL + Influencers</span>
+            <span class="font-bold text-white">6 Weeks</span>
+          </div>
+        </div>
+
+        <div class="p-7 rounded-3xl bg-brand-slate border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs mb-4">
+              <span class="font-bold uppercase tracking-wider text-brand-red">Real Estate &amp; Luxury</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-400 font-bold">5.4x Return on Spend</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2">
+              OOH Takeover &amp; High-Intent Investor Funnel
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+              Combined highway unipole billboards, bilingual landing experiences, Google SEM, and multi-touch retargeting generating 4,200+ qualified buyer inquiries.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+            <span>Scope: ATL OOH + SEM + Paid Social</span>
+            <span class="font-bold text-white">Q1&ndash;Q2 Scale</span>
+          </div>
+        </div>
+
+        <div class="p-7 rounded-3xl bg-brand-slate border border-white/10 flex flex-col justify-between">
+          <div>
+            <div class="flex items-center justify-between text-xs mb-4">
+              <span class="font-bold uppercase tracking-wider text-brand-red">E-Commerce &amp; Tech</span>
+              <span class="px-2.5 py-1 rounded-md bg-emerald-500/15 text-emerald-400 font-bold">-42% CPA Drop</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2">
+              Always-On Video Studio &amp; Performance Scaling
+            </h3>
+            <p class="text-xs sm:text-sm text-slate-400 leading-relaxed">
+              Produced 60+ monthly short-form performance ads paired with Meta Advantage+ and YouTube Shorts campaigns, multiplying recurring revenue 3.8x.
+            </p>
+          </div>
+          <div class="mt-6 pt-4 border-t border-white/10 flex items-center justify-between text-xs text-slate-300">
+            <span>Scope: Creative Studio + Paid Media</span>
+            <span class="font-bold text-white">3.8x Revenue</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. START YOUR BRAND CAMPAIGN WITH FLEXTIER (DARK THEME BRIEF BUILDER) -->
+  <!-- ===================================================================== -->
+  <section id="campaign-planner" class="py-20 sm:py-24 bg-brand-obsidian">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="rounded-3xl bg-brand-slate border border-white/10 shadow-dark-card overflow-hidden">
+        <div class="bg-gradient-to-r from-brand-red to-brand-crimson px-6 py-8 sm:px-10 text-white">
+          <span class="text-xs font-extrabold uppercase tracking-[0.22em] text-white/85 block mb-2">Let's Scale Your Brand</span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl tracking-tight">
+            Start Your Brand Campaign with FlexTier
+          </h2>
+          <p class="text-white/90 text-sm sm:text-base mt-2 max-w-2xl">
+            Select the advertising, creative, or digital services your brand needs. Our senior strategists will prepare a tailored growth roadmap within 24 hours.
+          </p>
+        </div>
+
+        <form id="campaign-form" action="https://formspree.io/f/xpprwkkq" method="POST" class="p-6 sm:p-10 space-y-6">
+          <input type="hidden" id="selected-services-input" name="selected_services" value="" />
+          <!-- Selected Services Multi-Select Pills -->
+          <div>
+            <label class="block font-display font-bold text-sm text-white mb-3">
+              1. Which services are you interested in? <span class="text-slate-400 font-normal">(Click to select multiple)</span>
+            </label>
+            <div id="service-checkbox-pills" class="flex flex-wrap gap-2">
+              <!-- Populated via JS -->
+            </div>
+          </div>
+
+          <!-- Brand & Contact Inputs -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label for="brand-name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Brand / Company Name *</label>
+              <input type="text" id="brand-name" name="brand_name" required placeholder="e.g., Nova Horizon Retail" class="w-full px-4 py-3 rounded-xl bg-brand-obsidian border border-white/15 text-white placeholder-slate-500 focus:border-brand-red focus:ring-2 focus:ring-brand-red/30 outline-none text-sm" />
+            </div>
+            <div>
+              <label for="contact-name" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Your Name &amp; Role *</label>
+              <input type="text" id="contact-name" name="contact_name" required placeholder="e.g., Sarah Al-Mansoor, Marketing Director" class="w-full px-4 py-3 rounded-xl bg-brand-obsidian border border-white/15 text-white placeholder-slate-500 focus:border-brand-red focus:ring-2 focus:ring-brand-red/30 outline-none text-sm" />
+            </div>
+            <div>
+              <label for="contact-email" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Work Email *</label>
+              <input type="email" id="contact-email" name="email" required placeholder="sarah@yourbrand.com" class="w-full px-4 py-3 rounded-xl bg-brand-obsidian border border-white/15 text-white placeholder-slate-500 focus:border-brand-red focus:ring-2 focus:ring-brand-red/30 outline-none text-sm" />
+            </div>
+            <div>
+              <label for="budget-tier" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Estimated Campaign Budget</label>
+              <select id="budget-tier" name="budget" class="w-full px-4 py-3 rounded-xl bg-brand-obsidian border border-white/15 text-white focus:border-brand-red focus:ring-2 focus:ring-brand-red/30 outline-none text-sm">
+                <option value="$5,000 - $15,000">$5,000 &ndash; $15,000 (Growth Launch)</option>
+                <option value="$15,000 - $50,000" selected>$15,000 &ndash; $50,000 (Omnichannel Scale)</option>
+                <option value="$50,000 - $150,000">$50,000 &ndash; $150,000 (ATL + Digital Dominance)</option>
+                <option value="$150,000+">$150,000+ (Enterprise Annual Retainer)</option>
+              </select>
+            </div>
+          </div>
+
+          <div>
+            <label for="campaign-goals" class="block text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">Campaign Objectives &amp; Timeline</label>
+            <textarea id="campaign-goals" name="goals" rows="3" placeholder="Tell us about your upcoming product launch, target audience, KPIs, or current marketing bottlenecks..." class="w-full px-4 py-3 rounded-xl bg-brand-obsidian border border-white/15 text-white placeholder-slate-500 focus:border-brand-red focus:ring-2 focus:ring-brand-red/30 outline-none text-sm"></textarea>
+          </div>
+
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+            <span class="text-xs text-slate-400">100% confidential &bull; Strict NDA protection available upon request.</span>
+            <button type="submit" class="px-8 py-4 rounded-xl bg-brand-red hover:bg-brand-crimson text-white font-display font-bold text-sm sm:text-base transition-colors shadow-crimson-glow cursor-pointer">
+              Submit Campaign Brief &rarr;
+            </button>
+          </div>
+        </form>
+
+        <!-- Confirmation Message Box -->
+        <div id="campaign-confirmation" class="hidden p-8 sm:p-12 text-center space-y-4 bg-brand-slate">
+          <div class="w-16 h-16 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 mx-auto flex items-center justify-center">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7" />
+            </svg>
+          </div>
+          <h3 class="font-display font-extrabold text-2xl text-white">Campaign Brief Received!</h3>
+          <p id="confirmation-summary" class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto leading-relaxed"></p>
+          <div class="pt-3">
+            <button onclick="resetCampaignForm()" class="px-6 py-2.5 rounded-xl border border-white/15 text-white font-display font-bold text-sm hover:bg-brand-elevated transition-colors cursor-pointer">
+              Submit Another Brief
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 9. DARK FOOTER WITH MATCHING FT LOGO                                  -->
+  <!-- ===================================================================== -->
+  <footer class="bg-brand-midnight border-t border-white/[0.07] pt-14 pb-10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
+        <!-- Brand Column -->
+        <div class="space-y-4">
+          <a href="#top" class="flex items-center gap-3.5">
+            <div class="w-11 h-11 rounded-xl overflow-hidden bg-brand-obsidian border border-white/15 shrink-0"><img src="https://i.pinimg.com/736x/51/63/07/516307413c361aa1ee4a1b748ed4a8b6.jpg" alt="FlexTier Advertising Logo" class="w-full h-full object-cover" /></div>
+            <div class="flex flex-col">
+              <span class="font-display font-extrabold text-lg text-white leading-none">
+                FlexTier <span class="text-brand-red">Advertising</span>
+              </span>
+              <span class="text-[10px] font-semibold uppercase tracking-[0.2em] text-slate-400 mt-1.5">
+                BRAND &bull; CREATIVE &bull; PERFORMANCE
+              </span>
+            </div>
+          </a>
+          <p class="text-sm text-slate-400 leading-relaxed">
+            Turning brand expectations into measurable market reality through Creative Design, ATL/BTL Advertising, Social Media, Influencer Partnerships, and Paid Performance.
+          </p>
+        </div>
+
+        <!-- 10 Pillars -->
+        <div>
+          <h4 class="font-display font-bold text-xs uppercase tracking-[0.2em] text-white mb-4">Core Pillars</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li><a href="#core-pillars" class="hover:text-brand-red transition-colors">Creative Development</a></li>
+            <li><a href="#core-pillars" class="hover:text-brand-red transition-colors">ATL &amp; BTL Advertising</a></li>
+            <li><a href="#core-pillars" class="hover:text-brand-red transition-colors">Experiential Marketing</a></li>
+            <li><a href="#core-pillars" class="hover:text-brand-red transition-colors">Branding &amp; Retail Trade</a></li>
+            <li><a href="#core-pillars" class="hover:text-brand-red transition-colors">Media Planning &amp; PR</a></li>
+          </ul>
+        </div>
+
+        <!-- Digital & Growth -->
+        <div>
+          <h4 class="font-display font-bold text-xs uppercase tracking-[0.2em] text-white mb-4">Digital &amp; Growth</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li><a href="#growth-engines" class="hover:text-brand-red transition-colors">Creative Designing</a></li>
+            <li><a href="#growth-engines" class="hover:text-brand-red transition-colors">Social Media Marketing</a></li>
+            <li><a href="#growth-engines" class="hover:text-brand-red transition-colors">Influencer Marketing</a></li>
+            <li><a href="#growth-engines" class="hover:text-brand-red transition-colors">Paid Marketing (SEM, Meta, TikTok)</a></li>
+            <li><a href="#what-we-do" class="hover:text-brand-red transition-colors">What We Do (24 Capabilities)</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact & New Business -->
+        <div>
+          <h4 class="font-display font-bold text-xs uppercase tracking-[0.2em] text-white mb-4">New Business Desk</h4>
+          <ul class="space-y-2.5 text-sm text-slate-400">
+            <li>hello@flextieradvertising.com</li>
+            <li class="pt-2 flex flex-wrap items-center gap-3">
+              <a href="contact.html" class="inline-flex items-center justify-center px-4 py-2 rounded-xl bg-brand-red hover:bg-brand-crimson text-white font-display font-bold text-xs transition-colors shadow-crimson-glow">Contact us</a>
+              <a href="#campaign-planner" class="inline-flex items-center gap-1.5 font-display font-bold text-brand-glow hover:underline text-xs">
+                Book a Strategy Call &rarr;
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 FlexTier Advertising. All rights reserved.</p>
+        <div class="flex items-center gap-6">
+          <a href="#why-flextier" class="hover:text-slate-300">Why FlexTier</a>
+          <a href="#credentials" class="hover:text-slate-300">Credentials</a>
+          <a href="#what-we-do" class="hover:text-slate-300">Capabilities</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================================================================== -->
+  <!-- DARK MODAL FOR INSPECTING ANY OF THE 10 SPECIALIZED PILLARS           -->
+  <!-- ===================================================================== -->
+  <div id="service-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-black/80 backdrop-blur-sm">
+    <div class="bg-brand-slate rounded-3xl max-w-xl w-full overflow-hidden shadow-2xl border border-white/15 animate-[fadeSlideUp_0.25s_ease]">
+      <div class="bg-gradient-to-r from-brand-red to-brand-crimson px-6 py-6 text-white flex items-center justify-between">
+        <div>
+          <span id="modal-service-num" class="text-xs font-extrabold uppercase tracking-widest text-white/80 block">PILLAR 01</span>
+          <h3 id="modal-service-title" class="font-display font-extrabold text-2xl mt-0.5">Pillar Title</h3>
+        </div>
+        <button onclick="closeServiceModal()" aria-label="Close modal" class="w-9 h-9 rounded-xl bg-black/20 hover:bg-black/35 text-white flex items-center justify-center transition-colors cursor-pointer">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="p-6 sm:p-8 space-y-5">
+        <p id="modal-service-desc" class="text-slate-300 text-sm sm:text-base leading-relaxed"></p>
+        <div>
+          <h4 class="text-xs font-extrabold uppercase tracking-wider text-slate-400 mb-3">Core Scope &amp; Deliverables</h4>
+          <ul id="modal-service-bullets" class="space-y-2.5 text-sm text-slate-200"></ul>
+        </div>
+        <div class="pt-4 border-t border-white/10 flex flex-col sm:flex-row gap-3 justify-end">
+          <button onclick="closeServiceModal()" class="px-5 py-2.5 rounded-xl border border-white/15 text-slate-300 font-display font-bold text-sm hover:bg-brand-elevated cursor-pointer">
+            Close
+          </button>
+          <button id="modal-select-btn" class="px-6 py-2.5 rounded-xl bg-brand-red hover:bg-brand-crimson text-white font-display font-bold text-sm shadow-crimson-glow cursor-pointer">
+            Add to My Campaign Brief &rarr;
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: SIMULATOR, 10 PILLARS INDEX, TABS, 24 GRID & PLANNER      -->
+  <!-- ===================================================================== -->
+  <script>
+    // -----------------------------------------------------------------------
+    // 2. 10 SPECIALIZED PILLARS TO SCALE (NAMES-ONLY CLEAN ARCHITECTURAL GRID)
+    // -----------------------------------------------------------------------
+    const corePillarsData = [
+      {
+        num: '01',
+        title: 'Creative Development',
+        tagline: 'Unleashing creativity that captures audiences and drives measurable brand recall.',
+        bullets: [
+          'Design & visual campaign systems',
+          'Concept and big-idea generation',
+          'Bilingual copywriting (English & Arabic)',
+          'Art direction, graphic design & motion'
+        ]
+      },
+      {
+        num: '02',
+        title: 'ATL Advertising',
+        tagline: 'Mass-reach media when the objective is category-wide visibility and authority.',
+        bullets: [
+          'Television commercials: concept, production & adaptation',
+          'Radio advertising: scripting, casting & studio production',
+          'Press advertising: newspapers & premier magazines',
+          'Outdoor & OOH: billboards, unipoles, bus shelters & transit'
+        ]
+      },
+      {
+        num: '03',
+        title: 'BTL Advertising',
+        tagline: 'Targeted, addressable activations engineered for direct consumer response.',
+        bullets: [
+          'Direct mail & VIP invitation campaigns',
+          'Point-of-sale (POS) and in-store communication',
+          'Samplers, wobblers, shelf strips & floor graphics',
+          'Brochures, leaflets & interactive product catalogues'
+        ]
+      },
+      {
+        num: '04',
+        title: 'Experiential Marketing',
+        tagline: 'Immersive physical and hybrid brand experiences that leave a lasting impression.',
+        bullets: [
+          'Brand activations, retail & high-footfall mall pop-ups',
+          'Events, exhibitions, conferences & executive seminars',
+          'Exhibition stand design, custom fabrication & installation',
+          'Event marketing & sponsorship activations'
+        ]
+      },
+      {
+        num: '05',
+        title: 'Branding & Strategy',
+        tagline: 'Your brand is your most valuable asset—we define, position, and scale it.',
+        bullets: [
+          'Brand strategy & positioning architecture',
+          'Market, audience & competitor intelligence',
+          'Communication frameworks & messaging playbooks',
+          'Brand naming, visual identity & guidelines'
+        ]
+      },
+      {
+        num: '06',
+        title: 'Retail & Trade Marketing',
+        tagline: 'Transforming store environments and trade sales tools into high-velocity revenue engines.',
+        bullets: [
+          'Retail branding and flagship store identity',
+          'Shop-in-shop and custom fixture design',
+          'Trade materials, distributor kits & sales tools',
+          'Corporate videos and brand films'
+        ]
+      },
+      {
+        num: '07',
+        title: 'Digital Advertising',
+        tagline: 'Paid digital media bought, tested, and optimized against strict revenue KPIs.',
+        bullets: [
+          'Search engine marketing (SEM) & pay-per-click (PPC)',
+          'Display advertising: rich media & programmatic banners',
+          'Paid social: Meta, TikTok, Snapchat & LinkedIn',
+          'Full-funnel retargeting & lookalike audience scaling'
+        ]
+      },
+      {
+        num: '08',
+        title: 'Digital Marketing',
+        tagline: 'Owned and earned digital authority across SEO, content, social, and web.',
+        bullets: [
+          'Social media management & community building',
+          'Platform-native bilingual content creation',
+          'Technical & on-page Search Engine Optimisation (SEO)',
+          'Local SEO & Google Business Profile dominance'
+        ]
+      },
+      {
+        num: '09',
+        title: 'Media Planning & Buying',
+        tagline: 'Delivering the right message to the right audience at peak buying intent.',
+        bullets: [
+          'Audience research & media consumption analysis',
+          'Omnichannel media strategy & channel mix modeling',
+          'Budget allocation & ROI scenario forecasting',
+          'Direct media buying & preferred rate negotiation'
+        ]
+      },
+      {
+        num: '10',
+        title: 'Public Relations',
+        tagline: 'Building, amplifying, and protecting a high-trust public reputation.',
+        bullets: [
+          'Press release authoring & editorial distribution',
+          'Tier-1 media relations & journalist outreach',
+          'Executive press kits & digital media packs',
+          'Product launch & announcement PR orchestration'
+        ]
+      }
+    ];
+
+    function renderPillarsNamesOnly() {
+      const grid = document.getElementById('pillars-names-grid');
+      if (!grid) return;
+
+      grid.innerHTML = corePillarsData.map((pillar, idx) => `
+        <button
+          type="button"
+          onclick="openServiceModal(${idx})"
+          class="pillar-index-card group text-left p-6 rounded-2xl bg-brand-slate border border-white/10 flex flex-col justify-between min-h-[140px] cursor-pointer focus:outline-none"
+        >
+          <div class="flex items-center justify-between w-full">
+            <span class="font-display font-extrabold text-xs tracking-[0.2em] text-brand-red">${pillar.num}</span>
+            <span class="w-7 h-7 rounded-lg bg-white/[0.04] group-hover:bg-brand-red text-slate-400 group-hover:text-white flex items-center justify-center transition-colors text-xs font-bold">
+              &nearr;
+            </span>
+          </div>
+          <h3 class="font-display font-extrabold text-lg text-white group-hover:text-white leading-snug mt-6">
+            ${pillar.title}
+          </h3>
+        </button>
+      `).join('');
+    }
+
+    // -----------------------------------------------------------------------
+    // 3. FLAGSHIP GROWTH ENGINES TABS (DARK EDITION)
+    // -----------------------------------------------------------------------
+    const pillarDetails = {
+      creative: {
+        badge: 'CREATIVE DESIGNING STUDIO',
+        title: 'Visual Identities & Ad Creatives Engineered to Stop the Scroll',
+        description: 'Great advertising begins with unmistakable visual authority. Our creative studio blends bold art direction, packaging design, motion graphics, and bilingual storytelling so your brand commands instant recognition.',
+        highlights: [
+          { label: 'Brand Identity & Packaging', text: 'Logo systems, typography, tactile packaging, and comprehensive brand books.' },
+          { label: 'High-Converting Ad Creatives', text: 'Thumb-stopping static carousels, HTML5 banners, and motion ad variations.' },
+          { label: 'Commercial Video & Photography', text: 'Studio product shoots, lifestyle reels, and broadcast TVC production.' },
+          { label: 'Bilingual Copy & Art Direction', text: 'Culturally tuned English & Arabic messaging crafted for emotional impact.' }
+        ],
+        metricValue: '3.2x',
+        metricLabel: 'Higher Ad Click-Through Rate vs. Industry Average'
+      },
+      social: {
+        badge: 'SOCIAL MEDIA MARKETING',
+        title: 'Turn Passive Followers into Loyal Brand Advocates',
+        description: 'We build cultural relevance on Instagram, TikTok, LinkedIn, X, and Snapchat. From monthly editorial calendars and trend-jacking short-form video to proactive community management, we turn social channels into daily growth engines.',
+        highlights: [
+          { label: 'Platform-Native Video Production', text: 'Vertical Reels, TikToks, and YouTube Shorts scripted for maximum retention.' },
+          { label: 'Strategic Content Calendars', text: 'Structured pillars balancing brand storytelling, product education, and viral hooks.' },
+          { label: 'Community & Reputation Management', text: 'Rapid response workflows that nurture customer trust and social proof.' },
+          { label: 'Social Listening & Trend Intelligence', text: 'Real-time competitor benchmarking and cultural momentum tracking.' }
+        ],
+        metricValue: '+215%',
+        metricLabel: 'Average Organic Engagement Lift Within 90 Days'
+      },
+      influencer: {
+        badge: 'INFLUENCER MARKETING',
+        title: 'Authentic Creator Partnerships with Tracked Commercial ROI',
+        description: 'Consumers trust people over logos. FlexTier manages end-to-end influencer campaigns—vetting creators for genuine audience quality, negotiating fair rates, scripting authentic integrations, and tracking promo-code conversions.',
+        highlights: [
+          { label: 'Data-Vetted Creator Matchmaking', text: 'Micro, macro, and celebrity talent filtered by audience demographics & fraud checks.' },
+          { label: 'Creative Briefs & Hook Scripting', text: 'Natural storytelling frameworks that feel organic while hitting key product benefits.' },
+          { label: 'Seeding, Unboxing & VIP Events', text: 'Curated PR boxes and live launch experiences that spark organic creator buzz.' },
+          { label: 'Whitelisting & Spark Ads Amplification', text: 'Boosting top-performing creator posts through paid media for exponential scale.' }
+        ],
+        metricValue: '4.6x',
+        metricLabel: 'Average Earned + Paid Influencer Campaign ROI'
+      },
+      paid: {
+        badge: 'PAID MARKETING & PERFORMANCE MEDIA',
+        title: 'Precision Media Buying Built for Predictable Revenue Scale',
+        description: 'Every dollar of ad spend is accountable. Our performance team architects full-funnel campaigns across Google Search, Meta, TikTok, Snapchat, LinkedIn, and Programmatic Display—continuously optimizing bids, audiences, and landing pages.',
+        highlights: [
+          { label: 'Full-Funnel Paid Social', text: 'Prospecting, dynamic catalog retargeting, and lookalike scaling on Meta & TikTok.' },
+          { label: 'High-Intent Search & Shopping (SEM)', text: 'Capturing active buyers on Google Search, Performance Max, and YouTube.' },
+          { label: 'Weekly Creative A/B Testing', text: 'Systematic testing of first-3-second video hooks, headlines, and CTAs.' },
+          { label: 'Live Attribution & ROAS Dashboards', text: 'Transparent tracking of CPA, LTV, pipeline value, and net return on ad spend.' }
+        ],
+        metricValue: '-38%',
+        metricLabel: 'Average Reduction in Customer Acquisition Cost'
+      }
+    };
+
+    function switchPillarTab(key) {
+      const data = pillarDetails[key];
+      if (!data) return;
+
+      document.querySelectorAll('.pillar-tab-btn').forEach(btn => {
+        btn.classList.remove('border-brand-red', 'bg-brand-slate', 'shadow-crimson-glow');
+        btn.classList.add('border-white/10', 'bg-brand-slate/60');
+        const span = btn.querySelector('span:first-child');
+        if (span) {
+          span.classList.remove('text-brand-red');
+          span.classList.add('text-slate-400');
+        }
+      });
+
+      const activeBtn = document.getElementById(`tab-btn-${key}`);
+      if (activeBtn) {
+        activeBtn.classList.remove('border-white/10', 'bg-brand-slate/60');
+        activeBtn.classList.add('border-brand-red', 'bg-brand-slate', 'shadow-crimson-glow');
+        const span = activeBtn.querySelector('span:first-child');
+        if (span) {
+          span.classList.remove('text-slate-400');
+          span.classList.add('text-brand-red');
+        }
+      }
+
+      const panel = document.getElementById('pillar-tab-content');
+      panel.innerHTML = `
+        <div class="tab-panel grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+          <div class="lg:col-span-8 space-y-5">
+            <span class="inline-block px-3 py-1 rounded-full bg-brand-red/15 border border-brand-red/30 text-brand-glow font-display font-extrabold text-xs tracking-wider">
+              ${data.badge}
+            </span>
+            <h3 class="font-display font-extrabold text-2xl sm:text-3xl text-white leading-tight">
+              ${data.title}
+            </h3>
+            <p class="text-slate-300 text-sm sm:text-base leading-relaxed">
+              ${data.description}
+            </p>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+              ${data.highlights.map(item => `
+                <div class="p-4 rounded-2xl bg-brand-obsidian/90 border border-white/10">
+                  <div class="font-display font-bold text-sm text-white flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-brand-red"></span>
+                    <span>${item.label}</span>
+                  </div>
+                  <p class="text-xs text-slate-400 mt-1.5 leading-relaxed">${item.text}</p>
+                </div>
+              `).join('')}
+            </div>
+          </div>
+
+          <div class="lg:col-span-4">
+            <div class="rounded-2xl bg-brand-obsidian text-white p-7 space-y-5 border border-white/10">
+              <div class="text-xs font-bold uppercase tracking-widest text-brand-red">Verified Benchmark</div>
+              <div class="font-display font-extrabold text-5xl text-white">${data.metricValue}</div>
+              <p class="text-sm text-slate-300 leading-relaxed">${data.metricLabel}</p>
+              <div class="pt-3 border-t border-white/10">
+                <button
+                  onclick="preselectCampaignService('${data.badge}')"
+                  class="w-full py-3.5 px-5 rounded-xl bg-brand-red hover:bg-brand-crimson text-white font-display font-bold text-sm transition-colors shadow-crimson-glow cursor-pointer"
+                >
+                  Book ${data.badge.split(' ')[0]} Strategy &rarr;
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // -----------------------------------------------------------------------
+    // 4. "WHAT WE DO" 24-CAPABILITY MATRIX (DARK SLATE EDITION)
+    // -----------------------------------------------------------------------
+    const whatWeDoItems = [
+      { title: 'In-Store Branding', icon: '<path d="M3 9l9-6 9 6v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/><path d="M3 9h18"/>' },
+      { title: 'Creative Concepts', icon: '<path d="M12 2v4M4.93 4.93l2.83 2.83M19.07 4.93l-2.83 2.83"/><path d="M9 14h6l1 6H8l1-6z"/><path d="M8 14a4 4 0 1 1 8 0"/>' },
+      { title: 'Packaging Design', icon: '<path d="M6 7l6-4 6 4v13l-6 2-6-2V7z"/><path d="M6 7l6 3 6-3"/><path d="M12 10v12"/>' },
+      { title: 'Photography & Videography', icon: '<rect x="3" y="7" width="14" height="12" rx="2"/><path d="M17 11l4-2v8l-4-2"/><circle cx="10" cy="13" r="3"/>' },
+      { title: 'Print Advertising', icon: '<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h4"/>' },
+      { title: 'Outdoor Advertising', icon: '<rect x="3" y="4" width="18" height="10" rx="1.5"/><path d="M12 14v7M8 21h8"/><path d="M7 9h6"/>' },
+      { title: 'Branding Design', icon: '<path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><circle cx="11" cy="11" r="2"/>' },
+      { title: 'Brand Strategy', icon: '<rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20l4-4 4 4"/><path d="M8 11l3-3 2 2 3-3"/>' },
+      { title: 'Marketing Campaigns', icon: '<path d="M3 11l12-5v12L3 13v-2z"/><path d="M15 9a4 4 0 0 1 0 6"/><path d="M7 14l1.5 5"/>' },
+      { title: 'Market Research', icon: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/><path d="M8 12v-2M11 12V8M14 12v-3"/>' },
+      { title: 'Product Launch', icon: '<path d="M12 2c3.5 3.5 5 7.5 5 11H7c0-3.5 1.5-7.5 5-11z"/><path d="M9 13l-2 4h10l-2-4"/><path d="M12 17v4"/>' },
+      { title: 'Event Management', icon: '<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/><path d="M9 15l2 2 4-4"/>' },
+      { title: 'Social Media Management', icon: '<circle cx="12" cy="7" r="3"/><path d="M6 20v-1a6 6 0 0 1 12 0v1"/><circle cx="5" cy="9" r="2"/><circle cx="19" cy="9" r="2"/>' },
+      { title: 'Search Engine Optimisation', icon: '<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8h18"/><circle cx="12" cy="13" r="2.5"/><path d="M12 9.5v1M12 15.5v1M8.5 13h1M14.5 13h1"/>' },
+      { title: 'Web Design & Development', icon: '<rect x="3" y="4" width="18" height="14" rx="2"/><path d="M8 21h8M12 18v3"/><path d="M9 10l-2 2 2 2M15 10l2 2-2 2"/>' },
+      { title: 'Content Creation', icon: '<rect x="4" y="4" width="16" height="13" rx="2"/><path d="M2 19h20"/><path d="M9 9h6M9 13h4"/>' },
+      { title: 'Influencer Management', icon: '<path d="M4 18V9M9 18V6M14 18v-5"/><circle cx="17" cy="10" r="3.5"/><path d="M19.5 12.5L22 15"/>' },
+      { title: 'Email Marketing', icon: '<rect x="3" y="6" width="18" height="13" rx="2"/><path d="M3 7l9 6 9-6"/>' },
+      { title: 'Pay-Per-Click Advertising', icon: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M13 12l5 8 1.5-3.5L23 15l-10-3z"/>' },
+      { title: 'Online Display Advertising', icon: '<rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/><rect x="7" y="8" width="10" height="5" rx="1"/>' },
+      { title: 'Media Planning & Buying', icon: '<path d="M4 13l8-5 8 5v6l-8 3-8-3v-6z"/><path d="M12 3v5M9 5l3-2 3 2"/>' },
+      { title: 'Public Relations', icon: '<path d="M3 11l11-4v10L3 13v-2z"/><rect x="14" y="6" width="6" height="6" rx="1"/><path d="M6 14l1.5 5"/>' },
+      { title: 'TV & Radio Advertising', icon: '<rect x="4" y="6" width="16" height="12" rx="2"/><path d="M8 3l4 3 4-3"/><path d="M9 12h6"/>' },
+      { title: 'Brand Identity', icon: '<circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><path d="M9 12h6"/>' }
+    ];
+
+    function renderWhatWeDoGrid() {
+      const grid = document.getElementById('what-we-do-grid');
+      if (!grid) return;
+
+      grid.innerHTML = whatWeDoItems.map(item => `
+        <button
+          type="button"
+          onclick="preselectCampaignService('${item.title.replace(/'/g, "\\'")}')"
+          class="what-we-do-cell group p-6 sm:p-8 border-r border-b border-white/10 flex flex-col items-center justify-center text-center min-h-[155px] sm:min-h-[175px] cursor-pointer focus:outline-none"
+        >
+          <svg class="w-9 h-9 sm:w-10 sm:h-10 text-slate-200 mb-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+            ${item.icon}
+          </svg>
+          <span class="font-display font-bold text-xs sm:text-sm text-slate-200 group-hover:text-white transition-colors leading-snug">
+            ${item.title}
+          </span>
+        </button>
+      `).join('');
+    }
+
+    // -----------------------------------------------------------------------
+    // 5. SERVICE MODAL & CAMPAIGN PLANNER MULTI-SELECT INTERACTIVITY
+    // -----------------------------------------------------------------------
+    let selectedServices = new Set(['Creative Designing', 'Social Media Marketing', 'Paid Marketing']);
+
+    const plannerOptions = [
+      'Creative Designing',
+      'Social Media Marketing',
+      'Influencer Marketing',
+      'Paid Marketing',
+      'Creative Development',
+      'ATL Advertising',
+      'BTL Advertising',
+      'Experiential Marketing',
+      'Branding & Strategy',
+      'Retail & Trade Marketing',
+      'Digital Advertising',
+      'Digital Marketing',
+      'Media Planning & Buying',
+      'Public Relations'
+    ];
+
+    function renderServicePills() {
+      const container = document.getElementById('service-checkbox-pills');
+      if (!container) return;
+
+      container.innerHTML = plannerOptions.map(option => {
+        const isSelected = selectedServices.has(option);
+        return `
+          <button
+            type="button"
+            onclick="toggleCampaignService('${option.replace(/'/g, "\\'")}')"
+            class="px-3.5 py-2 rounded-xl text-xs font-display font-bold border transition-all cursor-pointer ${
+              isSelected
+                ? 'bg-brand-red text-white border-brand-red shadow-crimson-glow'
+                : 'bg-brand-obsidian text-slate-300 border-white/10 hover:border-brand-red/50 hover:text-white'
+            }"
+          >
+            ${isSelected ? '&#10003; ' : '+ '}${option}
+          </button>
+        `;
+      }).join('');
+    }
+
+    function toggleCampaignService(serviceName) {
+      if (selectedServices.has(serviceName)) {
+        selectedServices.delete(serviceName);
+      } else {
+        selectedServices.add(serviceName);
+      }
+      renderServicePills(); syncSelectedServicesInput();
+    }
+
+    function preselectCampaignService(serviceName) {
+      if (!plannerOptions.includes(serviceName)) {
+        plannerOptions.push(serviceName);
+      }
+      selectedServices.add(serviceName);
+      renderServicePills(); syncSelectedServicesInput();
+      closeServiceModal();
+      const planner = document.getElementById('campaign-planner');
+      if (planner) {
+        planner.scrollIntoView({ behavior: 'smooth' });
+      }
+    }
+
+    function openServiceModal(index) {
+      const pillar = corePillarsData[index];
+      if (!pillar) return;
+
+      document.getElementById('modal-service-num').textContent = `PILLAR ${pillar.num}`;
+      document.getElementById('modal-service-title').textContent = pillar.title;
+      document.getElementById('modal-service-desc').textContent = pillar.tagline;
+
+      document.getElementById('modal-service-bullets').innerHTML = pillar.bullets.map(b => `
+        <li class="flex items-start gap-2.5">
+          <span class="w-5 h-5 rounded-full bg-brand-red/20 border border-brand-red/40 text-brand-glow flex items-center justify-center text-xs font-bold shrink-0 mt-0.5">&#10003;</span>
+          <span>${b}</span>
+        </li>
+      `).join('');
+
+      const selectBtn = document.getElementById('modal-select-btn');
+      selectBtn.onclick = () => preselectCampaignService(pillar.title);
+
+      const modal = document.getElementById('service-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeServiceModal() {
+      const modal = document.getElementById('service-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const iconOpen = document.getElementById('menu-icon-open');
+    const iconClose = document.getElementById('menu-icon-close');
+
+    if (mobileMenuBtn) {
+      mobileMenuBtn.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden');
+        iconClose.classList.toggle('hidden');
+      });
+    }
+
+    document.querySelectorAll('.mobile-nav-link').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+        iconOpen.classList.remove('hidden');
+        iconClose.classList.add('hidden');
+      });
+    });
+
+    function syncSelectedServicesInput() {
+      const hiddenInput = document.getElementById('selected-services-input');
+      if (hiddenInput) {
+        hiddenInput.value = Array.from(selectedServices).join(', ');
+      }
+    }
+
+    // Form Submission Handler (Formspree)
+    const campaignForm = document.getElementById('campaign-form');
+    if (campaignForm) {
+      campaignForm.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        syncSelectedServicesInput();
+        const brandName = document.getElementById('brand-name').value.trim();
+        const contactName = document.getElementById('contact-name').value.trim();
+        const budget = document.getElementById('budget-tier').value;
+        const chosen = Array.from(selectedServices);
+        const submitBtn = campaignForm.querySelector('button[type="submit"]');
+        const originalBtnText = submitBtn ? submitBtn.innerHTML : '';
+
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.innerHTML = 'Sending Brief...';
+        }
+
+        try {
+          const formData = new FormData(campaignForm);
+          const response = await fetch(campaignForm.action, {
+            method: 'POST',
+            body: formData,
+            headers: { 'Accept': 'application/json' }
+          });
+
+          if (!response.ok) {
+            throw new Error('Form submission failed');
+          }
+
+          const summary = `Thank you, ${contactName}. Our senior strategy pod has logged your brief for ${brandName} (${budget}) covering ${
+            chosen.length ? chosen.join(', ') : 'Full-Service Brand Growth'
+          }. Expect a tailored creative & media proposal in your inbox within 24 hours.`;
+
+          document.getElementById('confirmation-summary').textContent = summary;
+          campaignForm.classList.add('hidden');
+          document.getElementById('campaign-confirmation').classList.remove('hidden');
+        } catch (err) {
+          alert('There was an issue sending your brief. Please try again or visit contact.html.');
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.innerHTML = originalBtnText;
+          }
+        }
+      });
+    }
+
+    function resetCampaignForm() {
+      document.getElementById('campaign-form').reset();
+      document.getElementById('campaign-confirmation').classList.add('hidden');
+      document.getElementById('campaign-form').classList.remove('hidden');
+    }
+
+    document.getElementById('service-modal').addEventListener('click', (e) => {
+      if (e.target.id === 'service-modal') {
+        closeServiceModal();
+      }
+    });
+
+    // Initialize All Sections
+    window.addEventListener('DOMContentLoaded', () => {
+      const slider = document.getElementById('sim-budget-slider');
+      if (slider) {
+        slider.addEventListener('input', updateSimulator);
+      }
+      
+      renderPillarsNamesOnly();
+      switchPillarTab('creative');
+      renderWhatWeDoGrid();
+      renderServicePills(); syncSelectedServicesInput();
+    });
+  </script>
+</body>
+</html>
